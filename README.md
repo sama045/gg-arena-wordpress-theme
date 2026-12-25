@@ -1,29 +1,132 @@
-# GG Arena — WordPress Classic Theme
+# GG ARENA — WordPress Classic Theme
 
-A self-initiated portfolio project demonstrating custom WordPress theme development for a gaming and esports editorial website.
+A self-initiated portfolio project showcasing custom WordPress theme development for a gaming and esports editorial website.
 
-## Stack
-- WordPress Classic Theme
-- PHP 8+
-- HTML5
-- SCSS (source files in `assets/scss/`)
-- Vanilla JavaScript
-- Compiled CSS included in `assets/css/main.css`
+GG ARENA is built as a custom WordPress Classic Theme using PHP, SCSS, and Vanilla JavaScript. The project focuses on custom theme architecture, reusable template components, and structured content management without relying on page builders.
+
+## Overview
+
+GG ARENA is a gaming and esports editorial website concept designed to present gaming news, articles, and game information through a modern and responsive interface.
+
+The project demonstrates practical WordPress theme development skills, including custom PHP templates, content organization, and front-end implementation.
+
+## Tech Stack
+
+- **CMS:** WordPress
+- **Theme:** WordPress Classic Theme
+- **Backend:** PHP 8+
+- **Frontend:** HTML5, SCSS, Vanilla JavaScript
+- **Custom Fields:** Advanced Custom Fields (ACF)
+- **Styling:** Custom SCSS with compiled CSS
+- **Development:** Git & GitHub
+
+## Key Features
+
+- Custom WordPress Classic Theme built with PHP.
+- Custom page templates and template parts.
+- Reusable theme components.
+- SCSS-based stylesheet organization.
+- Responsive front-end layout.
+- Custom content structure for gaming-related content.
+- ACF integration for structured content fields.
+- No page builder used.
+
+## Project Structure
+
+```text
+gg-arena-wordpress-theme/
+│
+├── assets/
+│   ├── css/
+│   │   └── main.css
+│   ├── scss/
+│   ├── js/
+│   ├── images/
+│   └── fonts/
+│
+├── acf-json/
+│
+├── inc/
+│
+├── template-parts/
+│
+├── 404.php
+├── archive.php
+├── category.php
+├── footer.php
+├── front-page.php
+├── functions.php
+├── header.php
+├── home.php
+├── index.php
+├── page.php
+├── search.php
+├── searchform.php
+├── single.php
+├── style.css
+├── screenshot.png
+└── README.md
+```
 
 ## Installation
-1. Copy the `gg-arena` folder into `wp-content/themes/`.
-2. In WordPress Admin, go to **Appearance → Themes**.
-3. Activate **GG Arena**.
-4. Go to **Appearance → Menus**, create a menu and assign it to **Primary Menu**.
-5. Add a few published Posts with featured images. The latest post is used as the homepage featured story.
-6. Optionally create a static page and set it as the homepage in **Settings → Reading**. The `front-page.php` template will be used.
 
-## Notes
-- This is the theme foundation (Phase 1 starter), not the complete GG Arena website.
-- Custom Post Types and custom fields belong in a separate `gg-arena-core` plugin, which will be added in the next development phase.
-- ACF is not required for the theme to activate. ACF field groups and integrations will be introduced when the content model is implemented.
-- No page builder is required.
-- The theme does not include third-party game logos or copyrighted promotional artwork. Use properly licensed images for the demo.
+1. Download or clone this repository.
+
+   ```bash
+   git clone https://github.com/sama045/gg-arena-wordpress-theme.git
+   ```
+
+2. Copy the theme folder into your WordPress installation:
+
+   ```text
+   wp-content/themes/
+   ```
+
+3. Activate **GG ARENA** from the WordPress Admin Dashboard under:
+
+   `Appearance > Themes`
+
+4. Install and activate Advanced Custom Fields (ACF) if the theme uses ACF fields.
+
+5. Configure the required theme settings and content through the WordPress Dashboard.
 
 ## Development
-SCSS source is organized under `assets/scss/`. The compiled stylesheet is `assets/css/main.css`. Compile `assets/scss/main.scss` to `assets/css/main.css` with Sass when styles change.
+
+The project uses SCSS as its primary stylesheet source.
+
+- SCSS source files are located in `assets/scss/`.
+- Compiled CSS is included in `assets/css/main.css`.
+- Vanilla JavaScript is used for front-end interactions.
+
+If you make changes to the SCSS source files, compile them into CSS before deploying the theme.
+
+## Design Direction
+
+- Dark gaming and esports visual style.
+- Modern editorial layout.
+- Bold typography and visual hierarchy.
+- Responsive design for desktop, tablet, and mobile.
+- Gaming-inspired colors and interface elements.
+
+## Project Goals
+
+This project was created to demonstrate practical skills in:
+
+- WordPress Classic Theme Development.
+- PHP template customization.
+- WordPress theme structure and hierarchy.
+- ACF and structured content management.
+- SCSS architecture and front-end styling.
+- Responsive web development.
+- Git version control.
+
+## Notes
+
+- This repository contains the custom WordPress theme only.
+- WordPress Core and third-party plugins are not included.
+- ACF must be installed separately if required by the theme.
+- The project is intended for portfolio and demonstration purposes.
+
+## Author
+
+Developed as a personal portfolio project to showcase WordPress Theme Development and front-end development skills.
