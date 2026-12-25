@@ -4,6 +4,8 @@ A self-initiated portfolio project showcasing custom WordPress theme development
 
 GG ARENA is built as a custom WordPress Classic Theme using PHP, SCSS, and Vanilla JavaScript. The project focuses on custom theme architecture, reusable template components, and structured content management without relying on page builders.
 
+[Live Demo](https://gg-arena.gamer.free/)
+
 ## Overview
 
 GG ARENA is a gaming and esports editorial website concept designed to present gaming news, articles, and game information through a modern and responsive interface.
@@ -41,8 +43,7 @@ gg-arena-wordpress-theme/
 │   │   └── main.css
 │   ├── scss/
 │   ├── js/
-│   ├── images/
-│   └── fonts/
+│   └── images/
 │
 ├── acf-json/
 │
@@ -128,5 +129,7 @@ This project was created to demonstrate practical skills in:
 - The project is intended for portfolio and demonstration purposes.
 
 ## Author
+
+Saitip.S : [GitHub](https://github.com/sama045)
 
 Developed as a personal portfolio project to showcase WordPress Theme Development and front-end development skills.
