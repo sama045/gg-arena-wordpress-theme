@@ -1,0 +1,9 @@
+.site-footer { margin-top: 80px; padding: 58px 0 20px; background: #151824; border-top: 1px solid rgba(255,255,255,.08); }
+.site-footer__inner { display: flex; justify-content: space-between; gap: 40px; }
+.site-branding__text--footer { margin-bottom: 14px; }
+.site-footer__description { max-width: 360px; font-size: .92rem; }
+.footer-menu { display: flex; flex-wrap: wrap; gap: 18px; }
+.footer-menu a { color: #c4c8d6; font-size: .9rem; }
+.site-footer__bottom { margin-top: 38px; padding-top: 18px; border-top: 1px solid rgba(255,255,255,.08); }
+.site-footer__bottom p { margin: 0; font-size: .8rem; }
+@media (max-width: 640px) { .site-footer__inner { flex-direction: column; } }

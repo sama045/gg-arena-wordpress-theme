@@ -1,0 +1,8 @@
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 48px; padding: 0 20px; border: 1px solid transparent; border-radius: 8px; font-weight: 800; transition: transform .2s ease, background .2s ease; cursor: pointer; }
+.button:hover { transform: translateY(-2px); color: #fff; background-color: #7545e8; box-shadow: rgb(93 24 220) 0px 7px 29px 0px; }
+.button--primary { color: #fff; background: #7545e8; }
+.button--primary:hover { background: #8b5cf6; }
+.button--outline { color: #fff; border-color: rgba(255,255,255,.3); background: transparent; }
+.text-link { display: inline-flex; gap: 8px; color: #00d4ff; font-size: .9rem; font-weight: 800; }
+.eyebrow { display: inline-block; margin-bottom: 12px; color: #00d4ff; font-size: .72rem; font-weight: 900; letter-spacing: .16em; text-transform: uppercase; }
+.category-label { color: #bba4ff; font-size: .72rem; font-weight: 900; letter-spacing: .08em; text-transform: uppercase; }

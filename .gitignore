@@ -1,0 +1,46 @@
+# =========================
+# GG ARENA - WordPress Theme
+# =========================
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Sass
+.sass-cache/
+*.css.map
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# Operating System
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
+debug.log
+error_log
+
+# Temporary files
+.cache/
+tmp/
+temp/
+*.swp
+*.swo
+*~
+
+# Backup files
+*.sql
+*.sql.gz
+*.bak
+*.zip
